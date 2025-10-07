@@ -1,0 +1,24 @@
+.app {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+.quiz, .results, .start-screen {
+  padding: 20px;
+}
+.question h3 {
+  margin-bottom: 20px;
+}
+.options button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+.options button:hover {
+  background-color: #ddd;
+}
